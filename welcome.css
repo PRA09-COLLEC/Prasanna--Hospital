@@ -1,0 +1,345 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef8fa;
+}
+
+
+/* =========================
+   WELCOME PAGE
+========================= */
+
+.welcome-page {
+    min-height: 100vh;
+    padding: 35px 7%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+
+
+/* =========================
+   HOSPITAL IMAGE
+========================= */
+
+.hospital-image {
+    width: 100%;
+    max-width: 850px;
+    height: 250px;
+
+    overflow: hidden;
+
+    border-radius: 18px;
+
+    border: 5px solid white;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+
+    margin-bottom: -55px;
+
+    z-index: 1;
+}
+
+.hospital-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+/* =========================
+   MAIN WHITE CARD
+========================= */
+
+.welcome-content {
+    width: 90%;
+    max-width: 850px;
+
+    background: white;
+
+    border-radius: 20px;
+
+    padding: 80px 45px 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 45px;
+
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.09);
+
+    position: relative;
+}
+
+
+/* =========================
+   YOUR PHOTO
+========================= */
+
+.doctor-photo {
+    width: 190px;
+    height: 230px;
+
+    flex-shrink: 0;
+
+    overflow: hidden;
+
+    border-radius: 15px;
+
+    border: 5px solid #eef8fa;
+
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.doctor-photo img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+/* =========================
+   TEXT
+========================= */
+
+.welcome-text {
+    text-align: left;
+}
+
+.welcome-small {
+    color: #1689a3;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 8px;
+}
+
+.welcome-text h1 {
+    color: #123c55;
+
+    font-size: 36px;
+
+    margin-bottom: 7px;
+}
+
+.welcome-text h2 {
+    color: #3f7180;
+
+    font-size: 17px;
+
+    font-weight: normal;
+
+    margin-bottom: 17px;
+}
+
+.description {
+    color: #687b83;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    max-width: 450px;
+}
+
+
+/* =========================
+   LOADING DOTS
+========================= */
+
+.loading {
+    display: flex;
+
+    gap: 6px;
+
+    margin-top: 20px;
+}
+
+.loading span {
+    width: 7px;
+    height: 7px;
+
+    background: #1689a3;
+
+    border-radius: 50%;
+
+    animation: loading 1.2s infinite;
+}
+
+.loading span:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.loading span:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@keyframes loading {
+
+    0%, 100% {
+        opacity: 0.3;
+        transform: translateY(0);
+    }
+
+    50% {
+        opacity: 1;
+        transform: translateY(-5px);
+    }
+}
+
+
+/* =========================
+   REDIRECT
+========================= */
+
+.redirect {
+    color: #8a9ba1;
+
+    font-size: 11px;
+
+    margin-top: 8px;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+.enter-button {
+    display: inline-block;
+
+    margin-top: 15px;
+
+    padding: 11px 22px;
+
+    background: #1689a3;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 7px;
+
+    font-size: 13px;
+
+    transition: 0.3s;
+}
+
+.enter-button:hover {
+    background: #123c55;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   COPYRIGHT
+========================= */
+
+.copyright {
+    color: #8a9ba1;
+
+    font-size: 11px;
+
+    margin-top: 20px;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 750px) {
+
+    .hospital-image {
+        height: 200px;
+    }
+
+    .welcome-content {
+        flex-direction: column;
+
+        text-align: center;
+
+        padding: 75px 30px 35px;
+
+        gap: 25px;
+    }
+
+    .welcome-text {
+        text-align: center;
+    }
+
+    .loading {
+        justify-content: center;
+    }
+
+    .doctor-photo {
+        width: 170px;
+        height: 205px;
+    }
+
+    .welcome-text h1 {
+        font-size: 29px;
+    }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 500px) {
+
+    .welcome-page {
+        padding: 20px 5%;
+    }
+
+    .hospital-image {
+        height: 160px;
+        margin-bottom: -40px;
+    }
+
+    .welcome-content {
+        width: 95%;
+        padding: 60px 20px 30px;
+    }
+
+    .doctor-photo {
+        width: 145px;
+        height: 175px;
+    }
+
+    .welcome-text h1 {
+        font-size: 24px;
+    }
+
+    .welcome-text h2 {
+        font-size: 14px;
+    }
+
+    .description {
+        font-size: 13px;
+    }
+}
+

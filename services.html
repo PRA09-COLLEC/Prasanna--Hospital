@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Services | Prasanna Hospital Management
+    </title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+    <style>
+
+        /* =========================
+           SERVICES HEADER
+        ========================= */
+
+        .page-header {
+            text-align: center;
+
+            padding: 60px 20px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #e8f8fa,
+                    #f7fbff
+                );
+        }
+
+        .page-header h1 {
+            font-size: 42px;
+
+            color: #17324d;
+
+            margin-bottom: 10px;
+        }
+
+        .page-header h1 span {
+            color: #087f8c;
+        }
+
+        .page-header p {
+            color: #718096;
+
+            max-width: 600px;
+
+            margin: auto;
+        }
+
+
+        /* =========================
+           SERVICES SECTION
+        ========================= */
+
+        .services-section {
+
+            padding: 65px 8%;
+
+            background: white;
+
+        }
+
+
+        .services-container {
+
+            max-width: 1100px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 22px;
+
+        }
+
+
+        /* =========================
+           SERVICE CARD
+        ========================= */
+
+        .service-card {
+
+            background: #f8fcfd;
+
+            border: 1px solid #e1eef1;
+
+            border-radius: 15px;
+
+            padding: 25px 20px;
+
+            text-align: center;
+
+            transition: 0.3s;
+
+        }
+
+
+        .service-card:hover {
+
+            transform: translateY(-6px);
+
+            box-shadow:
+                0 12px 25px
+                rgba(0, 0, 0, 0.08);
+
+            border-color: #b8e3e7;
+
+        }
+
+
+        /* =========================
+           SERVICE ICON
+        ========================= */
+
+        .service-icon {
+
+            width: 60px;
+
+            height: 60px;
+
+            margin: 0 auto 15px;
+
+            border-radius: 14px;
+
+            background: #e1f5f7;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            font-size: 28px;
+
+        }
+
+
+        .service-card h2 {
+
+            color: #087f8c;
+
+            font-size: 19px;
+
+            margin-bottom: 8px;
+
+        }
+
+
+        .service-card p {
+
+            color: #718096;
+
+            font-size: 14px;
+
+            line-height: 1.6;
+
+        }
+
+
+        /* =========================
+           SERVICE BUTTON
+        ========================= */
+
+        .service-button {
+
+            display: inline-block;
+
+            margin-top: 15px;
+
+            padding: 8px 15px;
+
+            background: #087f8c;
+
+            color: white;
+
+            border-radius: 6px;
+
+            font-size: 13px;
+
+            font-weight: bold;
+
+        }
+
+
+        .service-button:hover {
+
+            background: #05636d;
+
+        }
+
+
+        /* =========================
+           EMERGENCY STRIP
+        ========================= */
+
+        .service-emergency {
+
+            margin-top: 55px;
+
+            padding: 25px;
+
+            border-radius: 15px;
+
+            background: #087f8c;
+
+            color: white;
+
+            text-align: center;
+
+        }
+
+
+        .service-emergency h2 {
+
+            margin-bottom: 5px;
+
+        }
+
+
+        .service-emergency p {
+
+            margin-bottom: 12px;
+
+        }
+
+
+        .emergency-number {
+
+            font-size: 25px;
+
+            font-weight: bold;
+
+        }
+
+
+        /* =========================
+           RESPONSIVE
+        ========================= */
+
+        @media (max-width: 800px) {
+
+            .services-container {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+
+            }
+
+        }
+
+
+        @media (max-width: 550px) {
+
+            .services-container {
+
+                grid-template-columns: 1fr;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     NAVIGATION
+========================= -->
+
+<header class="navbar">
+
+    <div class="logo">
+
+        <span>✚</span>
+
+        Prasanna Hospital
+
+    </div>
+
+
+    <nav>
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="doctors.html">
+            Doctors
+        </a>
+
+        <a href="services.html"
+           class="active">
+
+            Services
+
+        </a>
+
+        <a href="register.html">
+            Patient Register
+        </a>
+
+        <a href="appointment.html">
+            Appointment
+        </a>
+
+        <a href="about.html">
+            About
+        </a>
+
+        <a href="contact.html">
+            Contact
+        </a>
+
+    </nav>
+
+</header>
+
+
+
+<!-- =========================
+     PAGE HEADER
+========================= -->
+
+<section class="page-header">
+
+    <h1>
+
+        Our <span>Medical Services</span>
+
+    </h1>
+
+    <p>
+
+        Comprehensive healthcare services
+        designed around the needs of our patients.
+
+    </p>
+
+</section>
+
+
+
+<!-- =========================
+     SERVICES
+========================= -->
+
+<section class="services-section">
+
+
+    <div class="services-container">
+
+
+        <!-- Service 1 -->
+
+        <div class="service-card">
+
+            <div class="service-icon">
+                ❤️
+            </div>
+
+            <h2>
+                Cardiology
+            </h2>
+
+            <p>
+                Heart health checkups,
+                diagnosis and cardiac care.
+            </p>
+
+            <a href="appointment.html"
+               class="service-button">
+
+                Book Now
+
+            </a>
+
+        </div>
+
+
+
+        <!-- Service 2 -->
+
+        <div class="service-card">
+
+            <div class="service-icon">
+                🧠
+            </div>
+
+            <h2>
+                Neurology
+            </h2>
+
+            <p>
+                Specialized diagnosis and
+                treatment for neurological conditions.
+            </p>
+
+            <a href="appointment.html"
+               class="service-button">
+
+                Book Now
+
+            </a>
+
+        </div>
+
+
+
+        <!-- Service 3 -->
+
+        <div class="service-card">
+
+            <div class="service-icon">
+                🧒
+            </div>
+
+            <h2>
+                Pediatrics
+            </h2>
+
+            <p>
+                Complete healthcare services
+                for infants and children.
+            </p>
+
+            <a href="appointment.html"
+               class="service-button">
+
+                Book Now
+
+            </a>
+
+        </div>
+
+
+
+        <!-- Service 4 -->
+
+        <div class="service-card">
+
+            <div class="service-icon">
+                🦴
+            </div>
+
+            <h2>
+                Orthopedics
+            </h2>
+
+            <p>
+                Care for bones, joints,
+                muscles and movement problems.
+            </p>
+
+            <a href="appointment.html"
+               class="service-button">
+
+                Book Now
+
+            </a>
+
+        </div>
+
+
+
+        <!-- Service 5 -->
+
+        <div class="service-card">
+
+            <div class="service-icon">
+                🩺
+            </div>
+
+            <h2>
+                General Medicine
+            </h2>
+
+            <p>
+                General consultation,
+                health checkups and medical advice.
+            </p>
+
+            <a href="appointment.html"
+               class="service-button">
+
+                Book Now
+
+            </a>
+
+        </div>
+
+
+
+        <!-- Service 6 -->
+
+        <div class="service-card">
+
+            <div class="service-icon">
+                🧪
+            </div>
+
+            <h2>
+                Laboratory
+            </h2>
+
+            <p>
+                Reliable laboratory testing
+                and diagnostic services.
+            </p>
+
+            <a href="appointment.html"
+               class="service-button">
+
+                Book Now
+
+            </a>
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- Emergency -->
+
+    <div class="service-emergency">
+
+        <h2>
+            🚑 24/7 Emergency Care
+        </h2>
+
+        <p>
+            Emergency medical assistance
+            is available around the clock.
+        </p>
+
+        <div class="emergency-number">
+            ☎ 108
+        </div>
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    <div class="footer-content">
+
+
+        <div>
+
+            <h3>
+                Prasanna Hospital
+            </h3>
+
+            <p>
+                Providing quality healthcare
+                with compassion and dedication.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3>
+                Quick Links
+            </h3>
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="doctors.html">
+                Doctors
+            </a>
+
+            <a href="appointment.html">
+                Appointment
+            </a>
+
+        </div>
+
+
+        

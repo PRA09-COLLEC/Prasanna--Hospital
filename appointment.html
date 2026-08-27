@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Appointment | Prasanna Hospital Management
+    </title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+    <style>
+
+        /* =========================
+           PAGE HEADER
+        ========================= */
+
+        .page-header {
+            text-align: center;
+
+            padding: 55px 20px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #e8f8fa,
+                    #f7fbff
+                );
+        }
+
+        .page-header h1 {
+            font-size: 40px;
+
+            color: #17324d;
+
+            margin-bottom: 10px;
+        }
+
+        .page-header h1 span {
+            color: #087f8c;
+        }
+
+        .page-header p {
+            color: #718096;
+        }
+
+
+        /* =========================
+           APPOINTMENT SECTION
+        ========================= */
+
+        .appointment-section {
+
+            padding: 60px 8%;
+
+            background: white;
+
+        }
+
+
+        .appointment-container {
+
+            max-width: 950px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns:
+                0.8fr 1.5fr;
+
+            gap: 30px;
+
+        }
+
+
+        /* =========================
+           INFORMATION CARD
+        ========================= */
+
+        .appointment-info {
+
+            background: #087f8c;
+
+            color: white;
+
+            padding: 35px 28px;
+
+            border-radius: 18px;
+
+        }
+
+
+        .appointment-info h2 {
+
+            margin-bottom: 15px;
+
+        }
+
+
+        .appointment-info > p {
+
+            color: #e5f7f8;
+
+            font-size: 14px;
+
+            margin-bottom: 25px;
+
+        }
+
+
+        .info-item {
+
+            display: flex;
+
+            align-items: flex-start;
+
+            gap: 12px;
+
+            margin-bottom: 20px;
+
+        }
+
+
+        .info-icon {
+
+            width: 38px;
+
+            height: 38px;
+
+            border-radius: 8px;
+
+            background: rgba(255,255,255,0.15);
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            font-size: 19px;
+
+            flex-shrink: 0;
+
+        }
+
+
+        .info-item h3 {
+
+            font-size: 14px;
+
+            margin-bottom: 2px;
+
+        }
+
+
+        .info-item p {
+
+            color: #e5f7f8;
+
+            font-size: 13px;
+
+        }
+
+
+        /* =========================
+           APPOINTMENT FORM
+        ========================= */
+
+        .appointment-form {
+
+            background: #f8fcfd;
+
+            border: 1px solid #e1eef1;
+
+            border-radius: 18px;
+
+            padding: 35px;
+
+            box-shadow:
+                0 10px 30px
+                rgba(0, 0, 0, 0.05);
+
+        }
+
+
+        .appointment-form h2 {
+
+            color: #087f8c;
+
+            margin-bottom: 5px;
+
+        }
+
+
+        .form-description {
+
+            color: #718096;
+
+            font-size: 14px;
+
+            margin-bottom: 25px;
+
+        }
+
+
+        .form-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap: 18px;
+
+        }
+
+
+        .form-group {
+
+            display: flex;
+
+            flex-direction: column;
+
+        }
+
+
+        .form-group.full {
+
+            grid-column: 1 / -1;
+
+        }
+
+
+        .form-group label {
+
+            color: #17324d;
+
+            font-size: 14px;
+
+            font-weight: bold;
+
+            margin-bottom: 7px;
+
+        }
+
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+
+            padding: 12px 13px;
+
+            border: 1px solid #d6e3e8;
+
+            border-radius: 8px;
+
+            background: white;
+
+            outline: none;
+
+            font-size: 14px;
+
+            transition: 0.3s;
+
+        }
+
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+
+            border-color: #087f8c;
+
+            box-shadow:
+                0 0 0 3px
+                rgba(8, 127, 140, 0.1);
+
+        }
+
+
+        .form-group textarea {
+
+            min-height: 90px;
+
+            resize: vertical;
+
+        }
+
+
+        .required {
+
+            color: #e63946;
+
+        }
+
+
+        /* =========================
+           BUTTON
+        ========================= */
+
+        .appointment-button {
+
+            grid-column: 1 / -1;
+
+            padding: 14px;
+
+            border: none;
+
+            border-radius: 8px;
+
+            background: #087f8c;
+
+            color: white;
+
+            font-size: 16px;
+
+            font-weight: bold;
+
+            cursor: pointer;
+
+            transition: 0.3s;
+
+        }
+
+
+        .appointment-button:hover {
+
+            background: #05636d;
+
+        }
+
+
+        /* =========================
+           RESPONSIVE
+        ========================= */
+
+        @media (max-width: 750px) {
+
+            .appointment-container {
+
+                grid-template-columns: 1fr;
+
+            }
+
+        }
+
+
+        @media (max-width: 550px) {
+
+            .form-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+            .form-group.full {
+
+                grid-column: auto;
+
+            }
+
+            .appointment-button {
+
+                grid-column: auto;
+
+            }
+
+            .appointment-form {
+
+                padding: 25px 20px;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     NAVIGATION
+========================= -->
+
+<header class="navbar">
+
+    <div class="logo">
+
+        <span>✚</span>
+
+        Prasanna Hospital
+
+    </div>
+
+
+    <nav>
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="doctors.html">
+            Doctors
+        </a>
+
+        <a href="services.html">
+            Services
+        </a>
+
+        <a href="register.html">
+            Patient Register
+        </a>
+
+        <a href="appointment.html"
+           class="active">
+
+            Appointment
+
+        </a>
+
+        <a href="about.html">
+            About
+        </a>
+
+        <a href="contact.html">
+            Contact
+        </a>
+
+    </nav>
+
+</header>
+
+
+
+<!-- =========================
+     PAGE HEADER
+========================= -->
+
+<section class="page-header">
+
+    <h1>
+
+        Book an <span>Appointment</span>
+
+    </h1>
+
+    <p>
+
+        Schedule a consultation with
+        our experienced healthcare professionals.
+
+    </p>
+
+</section>
+
+
+
+<!-- =========================
+     APPOINTMENT SECTION
+========================= -->
+
+<section class="appointment-section">
+
+
+    <div class="appointment-container">
+
+
+        <!-- =====================
+             INFORMATION
+        ====================== -->
+
+        <div class="appointment-info">
+
+            <h2>
+                Why Book With Us?
+            </h2>
+
+            <p>
+                Make your healthcare journey easier
+                by scheduling your appointment online.
+            </p>
+
+
+            <div class="info-item">
+
+                <div class="info-icon">
+                    👨‍⚕️
+                </div>
+
+                <div>
+
+                    <h3>
+                        Experienced Doctors
+                    </h3>
+
+                    <p>
+                        Consult qualified healthcare
+                        professionals.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="info-item">
+
+                <div class="info-icon">
+                    🕐
+                </div>
+
+                <div>
+
+                    <h3>
+                        Flexible Timings
+                    </h3>
+
+                    <p>
+                        Choose a convenient date
+                        and time.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="info-item">
+
+                <div class="info-icon">
+                    🏥
+                </div>
+
+                <div>
+
+                    <h3>
+                        Modern Healthcare
+                    </h3>
+
+                    <p>
+                        Quality healthcare under
+                        one roof.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="info-item">
+
+                <div class="info-icon">
+                    ☎
+                </div>
+
+                <div>
+
+                    <h3>
+                        Emergency
+                    </h3>
+
+                    <p>
+                        Available 24/7 for emergencies.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =====================
+             FORM
+        ====================== -->
+
+        <div class="appointment-form">
+
+            <h2>
+                Appointment Details
+            </h2>
+
+            <p class="form-description">
+                Please provide your details to
+                request an appointment.
+            </p>
+
+
+            <form id="appointmentForm"
+                  onsubmit="bookAppointment(event)">
+
+
+                <div class="form-grid">
+
+
+                    <!-- Patient Name -->
+
+                    <div class="form-group">
+
+                        <label for="patientName">
+
+                            Patient Name
+                            <span class="required">*</span>
+
+                        </label>
+
+                        <input
+                            type="text"
+                            id="patientName"
+                            placeholder="Enter your name"
+                            required>
+
+                    </div>
+
+
+                    <!-- Phone -->
+
+                    <div class="form-group">
+
+                        <label for="appointmentPhone">
+
+                            Phone Number
+                            <span class="required">*</span>
+
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="appointmentPhone"
+                            placeholder="Enter phone number"
+                            required>
+
+                    </div>
+
+
+                    <!-- Department -->
+
+                    <div class="form-group">
+
+                        <label for="department">
+
+                            Department
+                            <span class="required">*</span>
+
+                        </label>
+
+                        <select id="department"
+                                required>
+
+                            <option value="">
+                                Select Department
+                            </option>
+
+                            <option>
+                                Cardiology
+                            </option>
+
+                            <option>
+                                Neurology
+                            </option>
+
+                            <option>
+                                Pediatrics
+                            </option>
+
+                            <option>
+                                Orthopedics
+                            </option>
+
+                            <option>
+                                General Medicine
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Doctor -->
+
+                    <div class="form-group">
+
+                        <label for="doctor">
+
+                            Select Doctor
+                            <span class="required">*</span>
+
+                        </label>
+
+                        <select id="doctor"
+                                required>
+
+                            <option value="">
+                                Select Doctor
+                            </option>
+
+                            <option>
+                                Dr. Rajesh Kumar
+                            </option>
+
+                            <option>
+                                Dr. Gnana Prasanna
+                            </option>
+
+                            <option>
+                                Dr. Guna Varshitha
+                            </option>
+
+                            <option>
+                                Dr. Vikram Singh
+                            </option>
+                            
+                            <option>
+                                Dr. Vamsi Krishna
+                            </option>
+
+                            <option>
+                                Dr. Sujatha
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Date -->
+
+                    <div class="form-group">
+
+                        <label for="appointmentDate">
+
+                            Appointment Date
+                            <span class="required">*</span>
+
+                        </label>
+
+                        <input
+                            type="date"
+                            id="appointmentDate"
+                            required>
+
+                    </div>
+
+
+                    <!-- Time -->
+
+                    <div class="form-group">
+
+                        <label for="appointmentTime">
+
+                            Preferred Time
+                            <span class="required">*</span>
+
+                        </label>
+
+                        <select id="appointmentTime"
+                                required>
+
+                            <option value="">
+                                Select Time
+                            </option>
+
+                            <option>
+                                09:00 AM
+                            </option>
+
+                            <option>
+                                10:00 AM
+                            </option>
+
+                            <option>
+                                11:00 AM
+                            </option>
+
+                            <option>
+                                02:00 PM
+                            </option>
+
+                            <option>
+                                03:00 PM
+                            </option>
+
+                            <option>
+                                04:00 PM
+                            </option>
+
+                            <option>
+                                05:00 PM
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Reason -->
+
+                    <div class="form-group full">
+
+                        <label for="reason">
+
+                            Reason for Visit
+
+                        </label>
+
+                        <textarea
+                            id="reason"
+                            placeholder="Briefly describe your reason for consultation">
+                        </textarea>
+
+                    </div>
+
+
+                    <!-- Submit -->
+
+                    <button
+                        type="submit"
+                        class="appointment-button">
+
+                        📅 Request Appointment
+
+                    </button>
+
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    <div class="footer-content">
+
+
+        <div>
+
+            <h3>
+                Prasanna Hospital
+            </h3>
+
+            <p>
+                Providing quality healthcare
+                with compassion and dedication.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3>
+                Quick Links
+            </h3>
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="doctors.html">
+                Doctors
+            </a>
+
+            <a href="services.html">
+                Services
+            </a>
+
+        </div>
+
+

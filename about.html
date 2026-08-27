@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        About Us | Prasanna Hospital Management
+    </title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+    <style>
+
+        /* =========================
+           PAGE HEADER
+        ========================= */
+
+        .page-header {
+            text-align: center;
+
+            padding: 60px 20px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #e8f8fa,
+                    #f7fbff
+                );
+        }
+
+        .page-header h1 {
+            font-size: 42px;
+
+            color: #17324d;
+
+            margin-bottom: 10px;
+        }
+
+        .page-header h1 span {
+            color: #087f8c;
+        }
+
+        .page-header p {
+            color: #718096;
+        }
+
+
+        /* =========================
+           ABOUT SECTION
+        ========================= */
+
+        .about-section {
+
+            padding: 70px 8%;
+
+            background: white;
+
+        }
+
+
+        .about-container {
+
+            max-width: 1100px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap: 50px;
+
+            align-items: center;
+
+        }
+
+
+        /* =========================
+           ABOUT VISUAL
+        ========================= */
+
+        .about-visual {
+
+            min-height: 360px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #dff4f6,
+                    #eefaff
+                );
+
+            border-radius: 25px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            position: relative;
+
+        }
+
+
+        .about-hospital-icon {
+
+            font-size: 130px;
+
+        }
+
+
+        .about-badge {
+
+            position: absolute;
+
+            bottom: 25px;
+
+            right: 25px;
+
+            background: white;
+
+            padding: 15px 20px;
+
+            border-radius: 12px;
+
+            box-shadow:
+                0 8px 25px
+                rgba(0,0,0,0.08);
+
+            text-align: center;
+
+        }
+
+
+        .about-badge strong {
+
+            display: block;
+
+            color: #087f8c;
+
+            font-size: 25px;
+
+        }
+
+
+        .about-badge span {
+
+            color: #718096;
+
+            font-size: 13px;
+
+        }
+
+
+        /* =========================
+           ABOUT CONTENT
+        ========================= */
+
+        .about-content .small-title {
+
+            color: #087f8c;
+
+            font-weight: bold;
+
+            letter-spacing: 1px;
+
+            margin-bottom: 8px;
+
+        }
+
+
+        .about-content h2 {
+
+            font-size: 34px;
+
+            color: #17324d;
+
+            margin-bottom: 18px;
+
+        }
+
+
+        .about-content p {
+
+            color: #718096;
+
+            font-size: 15px;
+
+            margin-bottom: 15px;
+
+        }
+
+
+        /* =========================
+           MISSION & VISION
+        ========================= */
+
+        .mission-section {
+
+            margin-top: 65px;
+
+            display: grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap: 20px;
+
+        }
+
+
+        .mission-card {
+
+            padding: 25px;
+
+            background: #f8fcfd;
+
+            border: 1px solid #e1eef1;
+
+            border-radius: 15px;
+
+        }
+
+
+        .mission-icon {
+
+            font-size: 30px;
+
+            margin-bottom: 10px;
+
+        }
+
+
+        .mission-card h3 {
+
+            color: #087f8c;
+
+            margin-bottom: 8px;
+
+        }
+
+
+        .mission-card p {
+
+            color: #718096;
+
+            font-size: 14px;
+
+        }
+
+
+        /* =========================
+           STATS
+        ========================= */
+
+        .stats-section {
+
+            padding: 55px 8%;
+
+            background: #087f8c;
+
+            color: white;
+
+        }
+
+
+        .stats-container {
+
+            max-width: 1000px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(4, 1fr);
+
+            gap: 20px;
+
+            text-align: center;
+
+        }
+
+
+        .stat h2 {
+
+            font-size: 32px;
+
+            margin-bottom: 3px;
+
+        }
+
+
+        .stat p {
+
+            color: #dff4f6;
+
+            font-size: 14px;
+
+        }
+
+
+        /* =========================
+           RESPONSIVE
+        ========================= */
+
+        @media (max-width: 800px) {
+
+            .about-container {
+
+                grid-template-columns: 1fr;
+
+            }
+
+            .stats-container {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+
+            }
+
+        }
+
+
+        @media (max-width: 550px) {
+
+            .mission-section {
+
+                grid-template-columns: 1fr;
+
+            }
+
+            .stats-container {
+
+                grid-template-columns: 1fr;
+
+            }
+
+            .about-content h2 {
+
+                font-size: 28px;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     NAVIGATION
+========================= -->
+
+<header class="navbar">
+
+    <div class="logo">
+
+        <span>✚</span>
+
+        Prasanna Hospital
+
+    </div>
+
+
+    <nav>
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="doctors.html">
+            Doctors
+        </a>
+
+        <a href="services.html">
+            Services
+        </a>
+
+        <a href="register.html">
+            Patient Register
+        </a>
+
+        <a href="appointment.html">
+            Appointment
+        </a>
+
+        <a href="about.html"
+           class="active">
+
+            About
+
+        </a>
+
+        <a href="contact.html">
+            Contact
+        </a>
+
+    </nav>
+
+</header>
+
+
+
+<!-- =========================
+     PAGE HEADER
+========================= -->
+
+<section class="page-header">
+
+    <h1>
+
+        About <span>Prasanna Hospital</span>
+
+    </h1>
+
+    <p>
+
+        Compassionate healthcare with
+        modern medical services.
+
+    </p>
+
+</section>
+
+
+
+<!-- =========================
+     ABOUT
+========================= -->
+
+<section class="about-section">
+
+
+    <div class="about-container">
+
+
+        <!-- Visual -->
+
+        <div class="about-visual">
+
+            <img src="images/hos.jpg.jpg"
+
+              alt="Prasanna Hospital"
+
+              class="about-hospital-image">
+
+            <div class="about-badge">
+
+                <strong>
+                    24/7
+                </strong>
+
+                <span>
+                    Healthcare Support
+                </span>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Content -->
+
+        <div class="about-content">
+
+            <div class="small-title">
+                WHO WE ARE
+            </div>
+
+            <h2>
+                Your Health,
+                Our Responsibility
+            </h2>
+
+            <p>
+                Prasanna Hospital Management is designed
+                to provide patients with convenient access
+                to healthcare services and information.
+            </p>
+
+            <p>
+                Our hospital brings together experienced
+                doctors, modern healthcare facilities and
+                patient-focused services under one roof.
+            </p>
+
+            <p>
+                We aim to make healthcare more accessible
+                through online patient registration,
+                appointment booking and easy access to
+                hospital information.
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- Mission and Vision -->
+
+    <div class="mission-section">
+
+
+        <div class="mission-card">
+
+            <div class="mission-icon">
+                🎯
+            </div>
+
+            <h3>
+                Our Mission
+            </h3>
+
+            <p>
+                To provide reliable, accessible and
+                patient-centered healthcare services
+                with compassion and professionalism.
+            </p>
+
+        </div>
+
+
+        <div class="mission-card">
+
+            <div class="mission-icon">
+                🌟
+            </div>
+
+            <h3>
+                Our Vision
+            </h3>
+
+            <p>
+                To create a modern healthcare environment
+                where technology and compassionate care
+                work together for better patient experiences.
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     STATS
+========================= -->
+
+<section class="stats-section">
+
+
+    <div class="stats-container">
+
+
+        <div class="stat">
+
+            <h2>
+                50+
+            </h2>
+
+            <p>
+                Healthcare Professionals
+            </p>
+
+        </div>
+
+
+        <div class="stat">
+
+            <h2>
+                15+
+            </h2>
+
+            <p>
+                Medical Departments
+            </p>
+
+        </div>
+
+
+        <div class="stat">
+
+            <h2>
+                24/7
+            </h2>
+
+            <p>
+                Emergency Support
+            </p>
+
+        </div>
+
+
+        <div class="stat">
+
+            <h2>
+                10K+
+            </h2>
+
+            <p>
+                Patients Served
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    <div class="footer-content">
+
+
+        <div>
+
+            <h3>
+                Prasanna Hospital
+            </h3>
+
+            <p>
+                Providing quality healthcare
+                with compassion and dedication.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3>
+                Quick Links
+            </h3>
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="doctors.html">
+                Doctors
+            </a>
+
+            <a href="services.html">
+                Services
+            </a>
+
+        </div>
+
+
+        
